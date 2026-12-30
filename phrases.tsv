@@ -1,0 +1,53 @@
+power-plug	Power connected.
+power-unplug	Running on battery.
+battery-low	Battery is low, sir. I recommend connecting the charger.
+battery-caution	Battery is critically low, sir. Please connect the charger immediately.
+battery-full	Battery is fully charged.
+desktop-login	Welcome back, sir. All systems are online.
+desktop-logout	Logging out. Goodbye, sir.
+service-login	Service connected.
+service-logout	Service disconnected.
+device-added	Device connected.
+device-removed	Device disconnected.
+media-insert-request	Please insert media.
+screen-capture	Screenshot captured.
+network-connectivity-established	Network connection established.
+network-connectivity-lost	Network connection lost.
+message-new-email	You have new mail, sir.
+message-new-instant	New message, sir.
+message-attention	Attention required.
+message-highlight	You have a mention.
+dialog-error	I'm afraid that didn't work, sir.
+dialog-error-serious	A serious error has occurred, sir.
+dialog-error-critical	Critical error. Immediate attention required.
+dialog-warning	Warning.
+dialog-warning-auth	Authentication required.
+suspend-error	Unable to suspend, sir.
+complete	Task complete, sir.
+completion-success	Task complete, sir.
+completion-fail	The task has failed, sir.
+completion-partial	Task partially complete.
+completion-rotation	Rotation complete.
+outcome-success	Success.
+outcome-failure	Failure.
+complete-media-burn	Disc burning complete.
+complete-media-error	Disc burning failed.
+game-over-winner	Victory, sir. Well played.
+game-over-loser	Defeat. Better luck next time, sir.
+alarm-clock-elapsed	Your alarm is ringing, sir.
+phone-incoming-call	Incoming call, sir.
+phone-outgoing-calling	Calling.
+phone-outgoing-busy	The line is busy.
+audio-test-signal	Audio test signal.
+audio-channel-front-left	Front left.
+audio-channel-front-right	Front right.
+audio-channel-front-center	Front center.
+audio-channel-rear-left	Rear left.
+audio-channel-rear-right	Rear right.
+audio-channel-rear-center	Rear center.
+audio-channel-side-left	Side left.
+audio-channel-side-right	Side right.
+theme-demo	Sound theme demonstration, sir.
+trash-empty	Trash emptied, sir.
+system-shutdown	Shutting down. Goodbye, sir.
+system-reboot	Restarting now, sir.

@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=JARVIS
+Comment=Spoken and electronic sounds for GNOME
+Inherits=freedesktop
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo

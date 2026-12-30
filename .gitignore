@@ -1,0 +1,12 @@
+# private: voice recordings and tokens
+ref*.wav
+*.mp3
+# local build and cache
+hf-cache/
+.venv-clone/
+voice-out/
+tones-out/
+.tmp-build/
+release/
+*.bak
+voice-out-old/
