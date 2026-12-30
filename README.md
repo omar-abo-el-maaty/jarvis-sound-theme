@@ -20,6 +20,8 @@ I plan to keep improving this theme as much as I can, to bring it closer to the 
 
 I will keep working on this theme as much as I can, to bring it closer to JARVIS.
 
+Also available on [OpenDesktop / gnome-look](https://www.opendesktop.org/p/2385863/).
+
 ## Requirements
 
 | Needed for | Tools |
